@@ -1,0 +1,6 @@
+{
+  "name": "RedBus Master",
+  "description": "Ultra-premium RedBus Clone and enterprise SaaS booking dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

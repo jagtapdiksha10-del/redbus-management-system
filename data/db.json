@@ -1,0 +1,655 @@
+{
+  "users": [
+    {
+      "id": "usr-1",
+      "name": "Diksha Jagtap",
+      "email": "rambhajagtap2017@gmail.com",
+      "phone": "+91 98765 43210",
+      "role": "admin",
+      "walletBalance": 2500,
+      "createdAt": "2026-07-21T14:57:30.765Z",
+      "savedPassengers": [
+        {
+          "id": "pass-1",
+          "name": "Diksha Jagtap",
+          "age": 28,
+          "gender": "Male"
+        },
+        {
+          "id": "pass-2",
+          "name": "Sita Jagtap",
+          "age": 26,
+          "gender": "Female"
+        }
+      ],
+      "favoriteRoutes": [
+        "Pune - Mumbai",
+        "Bangalore - Goa"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "usr-2",
+      "name": "John Doe",
+      "email": "user@example.com",
+      "phone": "+91 99999 88888",
+      "role": "user",
+      "walletBalance": 850,
+      "createdAt": "2026-07-21T14:57:30.765Z",
+      "savedPassengers": [],
+      "favoriteRoutes": [
+        "Mumbai - Pune"
+      ],
+      "status": "active"
+    }
+  ],
+  "operators": [
+    {
+      "id": "op-1",
+      "name": "National Travels",
+      "email": "national@travels.com",
+      "phone": "+91 90000 11111",
+      "license": "L-9382",
+      "status": "verified",
+      "rating": 4.8
+    },
+    {
+      "id": "op-2",
+      "name": "Intercity Express",
+      "email": "intercity@express.com",
+      "phone": "+91 90000 22222",
+      "license": "L-1122",
+      "status": "verified",
+      "rating": 4.5
+    },
+    {
+      "id": "op-3",
+      "name": "Orange Tours",
+      "email": "orange@tours.com",
+      "phone": "+91 90000 33333",
+      "license": "L-5544",
+      "status": "verified",
+      "rating": 4.7
+    },
+    {
+      "id": "op-4",
+      "name": "Neeta Travels",
+      "email": "neeta@travels.com",
+      "phone": "+91 90000 44444",
+      "license": "L-7722",
+      "status": "verified",
+      "rating": 4.2
+    }
+  ],
+  "drivers": [
+    {
+      "id": "drv-1",
+      "name": "Rajesh Kumar",
+      "phone": "+91 98980 12345",
+      "license": "DL-MH-12-9283",
+      "experience": 12,
+      "status": "active",
+      "rating": 4.9,
+      "imageUrl": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150"
+    },
+    {
+      "id": "drv-2",
+      "name": "Suresh Patil",
+      "phone": "+91 98980 54321",
+      "license": "DL-KA-03-8832",
+      "experience": 8,
+      "status": "on-duty",
+      "rating": 4.6,
+      "imageUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150"
+    },
+    {
+      "id": "drv-3",
+      "name": "Vikram Singh",
+      "phone": "+91 98980 77777",
+      "license": "DL-DL-01-3829",
+      "experience": 15,
+      "status": "active",
+      "rating": 4.8,
+      "imageUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150"
+    }
+  ],
+  "cities": [
+    {
+      "id": "cit-1",
+      "name": "Pune",
+      "code": "PNQ"
+    },
+    {
+      "id": "cit-2",
+      "name": "Mumbai",
+      "code": "BOM"
+    },
+    {
+      "id": "cit-3",
+      "name": "Bangalore",
+      "code": "BLR"
+    },
+    {
+      "id": "cit-4",
+      "name": "Goa",
+      "code": "GOI"
+    },
+    {
+      "id": "cit-5",
+      "name": "Hyderabad",
+      "code": "HYD"
+    },
+    {
+      "id": "cit-6",
+      "name": "Chennai",
+      "code": "MAA"
+    }
+  ],
+  "routes": [
+    {
+      "id": "rt-1",
+      "fromCityId": "cit-1",
+      "toCityId": "cit-2",
+      "distance": 150,
+      "travelTime": "03:30",
+      "boardingPoints": [
+        "Swargate",
+        "Wakad",
+        "Chinchwad"
+      ],
+      "droppingPoints": [
+        "Kalamboli",
+        "Vashi",
+        "Dadar"
+      ]
+    },
+    {
+      "id": "rt-2",
+      "fromCityId": "cit-2",
+      "toCityId": "cit-1",
+      "distance": 150,
+      "travelTime": "03:30",
+      "boardingPoints": [
+        "Dadar",
+        "Vashi",
+        "Kalamboli"
+      ],
+      "droppingPoints": [
+        "Chinchwad",
+        "Wakad",
+        "Swargate"
+      ]
+    },
+    {
+      "id": "rt-3",
+      "fromCityId": "cit-3",
+      "toCityId": "cit-4",
+      "distance": 560,
+      "travelTime": "11:00",
+      "boardingPoints": [
+        "Majestic",
+        "Yeshwanthpur",
+        "Nelamangala"
+      ],
+      "droppingPoints": [
+        "Mapusa",
+        "Panaji",
+        "Margao"
+      ]
+    },
+    {
+      "id": "rt-4",
+      "fromCityId": "cit-1",
+      "toCityId": "cit-3",
+      "distance": 840,
+      "travelTime": "15:00",
+      "boardingPoints": [
+        "Swargate",
+        "Katraj",
+        "Wakad"
+      ],
+      "droppingPoints": [
+        "Tumkur",
+        "Yeshwanthpur",
+        "Majestic"
+      ]
+    },
+    {
+      "id": "rt-5",
+      "fromCityId": "cit-5",
+      "toCityId": "cit-3",
+      "distance": 580,
+      "travelTime": "10:30",
+      "boardingPoints": [
+        "Gachibowli",
+        "Ameerpet",
+        "MGBS"
+      ],
+      "droppingPoints": [
+        "Hebbal",
+        "Majestic",
+        "Silk Board"
+      ]
+    }
+  ],
+  "buses": [
+    {
+      "id": "bus-1",
+      "busName": "Scania Multi-Axle Luxury",
+      "busNumber": "MH-12-Q-7832",
+      "operatorId": "op-1",
+      "driverId": "drv-1",
+      "busType": "Sleeper",
+      "ac": true,
+      "totalSeats": 30,
+      "price": 950,
+      "amenities": [
+        "Wifi",
+        "Charging Point",
+        "Water Bottle",
+        "Blanket",
+        "GPS",
+        "Emergency Exit"
+      ],
+      "rating": 4.8,
+      "images": [
+        "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=600"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "bus-2",
+      "busName": "Volvo 9600 Multi-Axle",
+      "busNumber": "MH-12-X-1122",
+      "operatorId": "op-2",
+      "driverId": "drv-2",
+      "busType": "Semi-Sleeper",
+      "ac": true,
+      "totalSeats": 36,
+      "price": 650,
+      "amenities": [
+        "Charging Point",
+        "Water Bottle",
+        "Blanket",
+        "GPS"
+      ],
+      "rating": 4.4,
+      "images": [
+        "https://images.unsplash.com/photo-1570125909232-eb263c188f7e?w=600"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "bus-3",
+      "busName": "Mercedes-Benz Luxury",
+      "busNumber": "KA-03-A-9922",
+      "operatorId": "op-3",
+      "driverId": "drv-3",
+      "busType": "Sleeper",
+      "ac": true,
+      "totalSeats": 28,
+      "price": 1450,
+      "amenities": [
+        "Wifi",
+        "Charging Point",
+        "Water Bottle",
+        "Blanket",
+        "GPS",
+        "Personal TV"
+      ],
+      "rating": 4.9,
+      "images": [
+        "https://images.unsplash.com/photo-1562620644-65ad6e373449?w=600"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "bus-4",
+      "busName": "Eicher Non-AC Seater",
+      "busNumber": "MH-14-K-5544",
+      "operatorId": "op-4",
+      "driverId": "drv-2",
+      "busType": "Seater",
+      "ac": false,
+      "totalSeats": 40,
+      "price": 400,
+      "amenities": [
+        "GPS"
+      ],
+      "rating": 3.9,
+      "images": [
+        "https://images.unsplash.com/photo-1518241353330-0f7941c2d9b5?w=600"
+      ],
+      "status": "active"
+    }
+  ],
+  "schedules": [
+    {
+      "id": "sch-1",
+      "busId": "bus-1",
+      "routeId": "rt-1",
+      "departureTime": "06:30",
+      "arrivalTime": "10:00",
+      "price": 950
+    },
+    {
+      "id": "sch-2",
+      "busId": "bus-2",
+      "routeId": "rt-1",
+      "departureTime": "14:00",
+      "arrivalTime": "17:30",
+      "price": 650
+    },
+    {
+      "id": "sch-3",
+      "busId": "bus-3",
+      "routeId": "rt-1",
+      "departureTime": "22:00",
+      "arrivalTime": "01:30",
+      "price": 1450
+    },
+    {
+      "id": "sch-4",
+      "busId": "bus-1",
+      "routeId": "rt-2",
+      "departureTime": "11:30",
+      "arrivalTime": "15:00",
+      "price": 950
+    },
+    {
+      "id": "sch-5",
+      "busId": "bus-3",
+      "routeId": "rt-3",
+      "departureTime": "20:00",
+      "arrivalTime": "07:00",
+      "price": 1650
+    },
+    {
+      "id": "sch-6",
+      "busId": "bus-2",
+      "routeId": "rt-4",
+      "departureTime": "19:00",
+      "arrivalTime": "10:00",
+      "price": 1100
+    }
+  ],
+  "bookings": [
+    {
+      "id": "bkg-1785507585574",
+      "userId": "usr-2",
+      "scheduleId": "sch-4",
+      "pnr": "PNR27482103",
+      "bookingDate": "2026-07-31T14:19:45.574Z",
+      "travelDate": "2026-07-29",
+      "amountPaid": 1000,
+      "paymentMethod": "UPI (PhonePe)",
+      "paymentStatus": "Paid",
+      "bookingStatus": "Confirmed",
+      "seatNumbers": [
+        "L2"
+      ],
+      "boardingPoint": "Swargate",
+      "droppingPoint": "Dadar",
+      "refundStatus": "None",
+      "passengerDetails": [
+        {
+          "name": "ssq2",
+          "age": 22,
+          "gender": "Male",
+          "seatNumber": "L2"
+        }
+      ]
+    },
+    {
+      "id": "bkg-1784646911982",
+      "userId": "usr-1",
+      "scheduleId": "sch-1",
+      "pnr": "PNR35484109",
+      "bookingDate": "2026-07-21T15:15:11.982Z",
+      "travelDate": "2026-07-21",
+      "amountPaid": 1000,
+      "paymentMethod": "UPI (PhonePe)",
+      "paymentStatus": "Paid",
+      "bookingStatus": "Confirmed",
+      "seatNumbers": [
+        "L2"
+      ],
+      "boardingPoint": "Swargate",
+      "droppingPoint": "Dadar",
+      "refundStatus": "None",
+      "passengerDetails": [
+        {
+          "name": "diksha",
+          "age": 18,
+          "gender": "Female",
+          "seatNumber": "L2"
+        }
+      ]
+    },
+    {
+      "id": "bkg-1",
+      "userId": "usr-1",
+      "scheduleId": "sch-3",
+      "pnr": "PNR83726419",
+      "bookingDate": "2026-07-20T14:32:00.000Z",
+      "travelDate": "2026-07-22",
+      "amountPaid": 1450,
+      "paymentMethod": "UPI (PhonePe)",
+      "paymentStatus": "Paid",
+      "bookingStatus": "Confirmed",
+      "seatNumbers": [
+        "L8"
+      ],
+      "boardingPoint": "Wakad",
+      "droppingPoint": "Dadar",
+      "refundStatus": "None",
+      "passengerDetails": [
+        {
+          "name": "Rambha Jagtap",
+          "age": 28,
+          "gender": "Male",
+          "seatNumber": "L8"
+        }
+      ]
+    },
+    {
+      "id": "bkg-2",
+      "userId": "usr-1",
+      "scheduleId": "sch-2",
+      "pnr": "PNR11094832",
+      "bookingDate": "2026-07-15T09:12:00.000Z",
+      "travelDate": "2026-07-17",
+      "amountPaid": 650,
+      "paymentMethod": "Credit Card",
+      "paymentStatus": "Paid",
+      "bookingStatus": "Completed",
+      "seatNumbers": [
+        "12"
+      ],
+      "boardingPoint": "Swargate",
+      "droppingPoint": "Vashi",
+      "refundStatus": "None",
+      "passengerDetails": [
+        {
+          "name": "Rambha Jagtap",
+          "age": 28,
+          "gender": "Male",
+          "seatNumber": "12"
+        }
+      ]
+    }
+  ],
+  "coupons": [
+    {
+      "id": "cp-1",
+      "code": "SUPERBUS20",
+      "description": "Get 20% off up to ₹150 on major routes",
+      "discountType": "Percentage",
+      "value": 20,
+      "minBookingAmount": 500,
+      "status": "active"
+    },
+    {
+      "id": "cp-2",
+      "code": "FREERIDE",
+      "description": "Get ₹100 flat off on transactions above ₹800",
+      "discountType": "Fixed",
+      "value": 100,
+      "minBookingAmount": 800,
+      "status": "active"
+    },
+    {
+      "id": "cp-3",
+      "code": "FIRSTBREEZE",
+      "description": "Get flat ₹50 off on standard buses",
+      "discountType": "Fixed",
+      "value": 50,
+      "minBookingAmount": 300,
+      "status": "active"
+    }
+  ],
+  "offers": [
+    {
+      "id": "of-1",
+      "title": "Monsoon Special Flat 25% Off",
+      "description": "Enjoy the scenic drives this monsoon with national travels. Maximum discount up to ₹250.",
+      "promoCode": "MONSOON25",
+      "bannerUrl": "https://images.unsplash.com/photo-1501854140801-50d01698950b?w=600"
+    },
+    {
+      "id": "of-2",
+      "title": "Corporate Traveler Bonus Reward",
+      "description": "Get double wallet cashback when paying with business cards.",
+      "promoCode": "CORPBIZ",
+      "bannerUrl": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "not-1785507585574",
+      "userId": "usr-2",
+      "title": "Trip Booked Successfully!",
+      "message": "Your booking for PNR: PNR27482103 to board at Swargate is confirmed. Download your PWA ticket.",
+      "type": "booking",
+      "read": false,
+      "date": "2026-07-31T14:19:45.574Z"
+    },
+    {
+      "id": "not-1784646911982",
+      "userId": "usr-1",
+      "title": "Trip Booked Successfully!",
+      "message": "Your booking for PNR: PNR35484109 to board at Swargate is confirmed. Download your PWA ticket.",
+      "type": "booking",
+      "read": false,
+      "date": "2026-07-21T15:15:11.982Z"
+    },
+    {
+      "id": "not-1",
+      "userId": "usr-1",
+      "title": "Booking Confirmed!",
+      "message": "Your trip to Dadar on MH-12-Q-7832 is confirmed. PNR: PNR83726419. Happy Journey!",
+      "type": "booking",
+      "read": false,
+      "date": "2026-07-21T14:57:30.765Z"
+    },
+    {
+      "id": "not-2",
+      "userId": "usr-1",
+      "title": "Sign-up Bonus Credited!",
+      "message": "₹500 has been credited to your RedBus Master wallet as registration reward.",
+      "type": "offer",
+      "read": true,
+      "date": "2026-07-21T14:57:30.765Z"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rv-1",
+      "userId": "usr-2",
+      "userName": "Alekya K",
+      "busId": "bus-1",
+      "rating": 5,
+      "comment": "Superb neatness, punctuality was top notch. Recommended!",
+      "date": "2026-07-19"
+    },
+    {
+      "id": "rv-2",
+      "userId": "usr-1",
+      "userName": "Rambha Jagtap",
+      "busId": "bus-3",
+      "rating": 5,
+      "comment": "Luxury redefined, blanket was clean, personal tv was amazing.",
+      "date": "2026-07-20"
+    }
+  ],
+  "wallet": [
+    {
+      "id": "w-1",
+      "userId": "usr-1",
+      "amount": 500,
+      "type": "credit",
+      "description": "Registration Promo Bonus",
+      "date": "2026-07-21T14:57:30.765Z"
+    },
+    {
+      "id": "w-2",
+      "userId": "usr-1",
+      "amount": 2000,
+      "type": "credit",
+      "description": "UPI Direct Top Up",
+      "date": "2026-07-21T14:57:30.765Z"
+    }
+  ],
+  "activityLogs": [
+    {
+      "id": "log-1785507585576",
+      "userId": "usr-2",
+      "userName": "John Doe",
+      "action": "Booked Ticket PNR27482103 for ₹1000",
+      "timestamp": "2026-07-31T14:19:45.576Z"
+    },
+    {
+      "id": "log-1784647465255",
+      "userId": "usr-1",
+      "userName": "Rambha Jagtap",
+      "action": "Successfully logged in to console",
+      "timestamp": "2026-07-21T15:24:25.255Z"
+    },
+    {
+      "id": "log-1784646911983",
+      "userId": "usr-1",
+      "userName": "Rambha Jagtap",
+      "action": "Booked Ticket PNR35484109 for ₹1000",
+      "timestamp": "2026-07-21T15:15:11.983Z"
+    },
+    {
+      "id": "log-1784646845135",
+      "userId": "usr-1",
+      "userName": "Rambha Jagtap",
+      "action": "Successfully logged in to console",
+      "timestamp": "2026-07-21T15:14:05.135Z"
+    },
+    {
+      "id": "log-1",
+      "userId": "usr-1",
+      "userName": "Rambha Jagtap",
+      "action": "Logged in via Web console",
+      "timestamp": "2026-07-21T14:57:30.765Z"
+    },
+    {
+      "id": "log-2",
+      "userId": "usr-1",
+      "userName": "Rambha Jagtap",
+      "action": "Booked Bus Ticket PNR83726419",
+      "timestamp": "2026-07-21T14:57:30.765Z"
+    }
+  ],
+  "settings": {
+    "id": "set-1",
+    "theme": "dark",
+    "notificationsEnabled": true,
+    "smsAlertsEnabled": true,
+    "whatsappAlertsEnabled": true,
+    "language": "en"
+  }
+}
